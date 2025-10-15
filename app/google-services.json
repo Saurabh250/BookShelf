@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1084078637633",
+    "project_id": "bookshelf-830d0",
+    "storage_bucket": "bookshelf-830d0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1084078637633:android:3ce86c78b856631583bcc0",
+        "android_client_info": {
+          "package_name": "com.example.bookshelf"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvlemZwtxX4vPL2Fv543lmfFjNHhcAAfk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
